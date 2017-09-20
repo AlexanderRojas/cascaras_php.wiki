@@ -47,10 +47,10 @@ La verdad es que el futuro no se ve claro, pero lo que, si es que a pesar de que
 
 
 ## Bibliografía:
-wikipedia.org
-ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
+www.wikipedia.org
+www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
 www.oscarblancarteblog.com/2017/03/06/soap-vs-rest-2/
-stackoverflow.com/questions/19884295/soap-vs-rest-differences
+www.stackoverflow.com/questions/19884295/soap-vs-rest-differences
 
 
 
