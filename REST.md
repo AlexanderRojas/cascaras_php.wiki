@@ -18,8 +18,6 @@ Otra de las grandes ventajas que presenta JSON sobre SOAP es el performance, ya 
 Ahora bien, desde mi punto de vista REST debería ser utilizado para obtener datos en aplicaciones WEB que funcionan principalmente con el Modelo MVC del lado del cliente, es decir, que todos los procesamientos se realizan desde el navegador y que solo va al backend para obtener o actualiza la base de datos. Otra de las situaciones es cuando tenemos aplicaciones donde los recursos de procesamiento son bajos y con ancho de banda limitado, como sería el caso de las aplicaciones móviles o robótica.
 
 ## SOAP vs REST
-Desafortunadamente, hay un montón de información errónea y conceptos erróneos alrededor de REST. No solo su pregunta y la respuesta de @cmd reflejan esas, sino la mayoría de las preguntas y respuestas relacionadas con el tema sobre Desbordamiento de pila.
-
 SOAP y REST no se pueden comparar directamente, ya que el primero es un protocolo (o al menos trata de ser) y el segundo es un estilo arquitectónico. Esta es probablemente una de las fuentes de confusión alrededor, ya que la gente tiende a llamar a REST cualquier API HTTP que no sea SOAP.
 
 Empujando las cosas un poco y tratando de establecer una comparación, la principal diferencia entre SOAP y REST es el grado de acoplamiento entre las implementaciones de cliente y servidor. Un cliente SOAP funciona como una aplicación de escritorio personalizada, estrechamente acoplada al servidor. Hay un contrato rígido entre el cliente y el servidor, y se espera que todo se rompa si cualquiera de los dos cambia algo. Necesita actualizaciones constantes después de cualquier cambio, pero es más fácil determinar si el contrato se está siguiendo.
