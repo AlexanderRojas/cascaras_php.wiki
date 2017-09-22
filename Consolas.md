@@ -1,4 +1,5 @@
 # MySQL
+
 Definir Collation utf8: 
 - cambiar a usuario root  con: alexander@LinuxPC:/var/www$ sudo su
 - Cambiar a carpeta /etc/mysql con: root@LinuxPC:/var/www# cd /etc/mysql
@@ -8,18 +9,32 @@ Definir Collation utf8:
 - caracter-set-server = utf8mb4
   
 Entrar a MySQL : alexander@LinuxPC:/var/www$ mysql -u root -p
+
 Ver las bases de datos existentes: mysql> show databases;
+
 Borrar base de datos: mysql> drop database cascaras_php;
+
 Crearuna base de datos: mysql> CREATE DATABASE cascaras;
+
 Crear un nuevo usuario: mysql> CREATE USER 'cascarasuser'@'localhost' IDENTIFIED BY 'C45c4r45.pass';
+
 Dar Privilegios : mysql> GRANT ALL PRIVILEGES ON cascaras.* TO 'cascarasuser'@'localhost';
+
 mysql> FLUSH PRIVILEGES;
+
 El comando mencionado anteriormente fuerza la recarga de esta caché, leyéndola directamente de disco (o de la caché del sistema de archivos), tal y como el manual de referencia de MySQL indica claramente (teniendo incluso su propia sección When Privilege Changes Take Effect “Cuándo tienen efecto los cambios de privilegios”). Sin embargo, su ejecución es totalmente innecesaria en la mayoría de los casos prácticos porque: ... https://dbahire.com/dejad-de-usar-flush-privileges/
+
 Salir: mysql> quit
+
 Entrar con nuevo usuario: root@LinuxPC:/etc/mysql# mysql -u cascarasuser -p
+
 Usar la base nueva: mysql> use cascaras;
-Crear tabla: CREATE TABLE cascaras (preg VARCHAR(100), resp1 VARCHAR(100), resp2 VARCHAR(100), resp3 VARCHAR(100), resp4 VARCHAR(100));
+
+Crear tabla: CREATE TABLE cascaras (preg VARCHAR(100), resp1 VARCHAR(100), resp2 VARCHAR(100), resp3 
+VARCHAR(100), resp4 VARCHAR(100));
+
 Comprobar la tabla:mysql> describe cascaras;
+
 Añadir Registros: INSERT INTO cascaras VALUES ('PHP es un acrónimo recursivo que significa: ', 'Processador Hypermedia Professional', 'Processador HTTP', 'Processador Hypertext HTTP', 'Hypertext Preprocessor');
 Comprobar los datos: mysql> SELECT * FROM cascaras;
 
