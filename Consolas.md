@@ -52,10 +52,8 @@ Cambiar usuario y grupo de la carpeta para no dejarla con root: root@LinuxPC:/va
 
 Para ver quién lanza los servicios y saber a quien darle permisos: root@LinuxPC:/var/www/cascaras_php# ps aux | egrep '(apache|httpd)'
 
-
-
-
- 
+Dar permiso a apache sobre el proyecto: root@LinuxPC:/var/www# setfacl -R -m u:www-data:rX cascaras_php
+En otras carpetas tal vez haya que dar permiso de escritura como en var/logs y var/cache
 
 
 
