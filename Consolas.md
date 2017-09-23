@@ -41,6 +41,14 @@ Comprobar los datos: mysql> SELECT * FROM cascaras;
 # Git
 Clonar: root@LinuxPC:/var/www# git clone https://github.com/Fullceng/cascaras_php.git
 Comprobar: root@LinuxPC:/var/www# ls -lart
+
+Cualquier proceso en Linux pertenece a un usuario. Ejecutanto el comando 'ps aux' se ven todos los procesos con sus propietarios y ejecutando 'top' se ven en tiempo real. 
+
+Ver los usuarios: root@LinuxPC:/var/www# cat /etc/passwd
+
+Ver los grupos: root@LinuxPC:/var/www# cat /etc/group
+
+
  
 
 
