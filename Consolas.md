@@ -57,6 +57,8 @@ En otras carpetas tal vez haya que dar permiso de escritura como en var/logs y v
 
 Activar rewrite: root@LinuxPC:/etc/php/7.1# a2enmod rewrite - service apache2 restart
 
+https://httpd.apache.org/docs/current/es/howto/htaccess.html
+
 # vim 
 
 vi / vim mostrar número de línea de comandos
