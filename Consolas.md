@@ -50,6 +50,10 @@ Ver los grupos: root@LinuxPC:/var/www# cat /etc/group
 
 Cambiar usuario y grupo de la carpeta para no dejarla con root: root@LinuxPC:/var/www# chown alexander:alexander cascaras_php -R
 
+Para ver quién lanza los servicios y saber a quien darle permisos: root@LinuxPC:/var/www/cascaras_php# ps aux | egrep '(apache|httpd)'
+
+
+
 
  
 
