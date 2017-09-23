@@ -64,7 +64,18 @@ https://httpd.apache.org/docs/current/es/howto/htaccess.html
 
 Más bien hacer configuraciones en los ficheros de configuración principal httpd.conf.
 
-Buscar dónde está configurado el document root
+Buscar dónde está configurado el DocumentRoot en vim  es con /DocumentRoot. Primero en apache2.conf donde no lo encontramos pero aquí tendremos que volver porque el DocumentRoot está limitado a estas configuraciones de este archivo. Entramos a sites-available y abrimos el que está por defecto root@LinuxPC:/etc/apache2/sites-available# vim 000-default.conf  y modificamos  DocumentRoot /var/www/html/cascaras_php y volvemos al apache2.conf para configurar justamente ese directorio acabamos de apuntar a nuestro proyecto. Ubicamos:
+
+<Directory /var/www/>
+        Options Indexes FollowSymLinks
+        AllowOverride None
+        Require all granted
+</Directory>
+Options Indexes FollowSymLinks,se elimina para que nadie que no sepa una dirección no va a poder seguir los directorios
+
+Y lo cambiamos por:
+
+
 
 # vim 
 
