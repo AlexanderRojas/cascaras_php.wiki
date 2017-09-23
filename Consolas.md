@@ -39,7 +39,9 @@ Añadir Registros: INSERT INTO cascaras VALUES ('PHP es un acrónimo recursivo q
 Comprobar los datos: mysql> SELECT * FROM cascaras;
 
 # Git
-Clonar: root@LinuxPC:/var/www# git clone https://github.com/Fullceng/cascaras_php.git 
+Clonar: root@LinuxPC:/var/www# git clone https://github.com/Fullceng/cascaras_php.git
+Comprobar: root@LinuxPC:/var/www# ls -lart
+ 
 
 
 
