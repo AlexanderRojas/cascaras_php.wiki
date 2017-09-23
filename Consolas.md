@@ -48,6 +48,8 @@ Ver los usuarios: root@LinuxPC:/var/www# cat /etc/passwd
 
 Ver los grupos: root@LinuxPC:/var/www# cat /etc/group
 
+Cambiar usuario y grupo de la carpeta para no dejarla con root: root@LinuxPC:/var/www# chown alexander:alexander cascaras_php -R
+
 
  
 
