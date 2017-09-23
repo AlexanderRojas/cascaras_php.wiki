@@ -57,6 +57,8 @@ En otras carpetas tal vez haya que dar permiso de escritura como en var/logs y v
 
 # Configurar Apache
 
+Importante: Hacer copias de seguridad antes de modificar los archivos.
+
 Activar rewrite: root@LinuxPC:/etc/apache2# a2enmod rewrite rewrite - service apache2 restart
 
 Se aconseja NO usar archivos .htaccess
