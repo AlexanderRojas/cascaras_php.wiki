@@ -55,6 +55,27 @@ Para ver quién lanza los servicios y saber a quien darle permisos: root@LinuxPC
 Dar permiso a apache sobre el proyecto: root@LinuxPC:/var/www# setfacl -R -m u:www-data:rX cascaras_php
 En otras carpetas tal vez haya que dar permiso de escritura como en var/logs y var/cache
 
+#vim
+
+vi / vim mostrar número de línea de comandos
+
+Para mostrar números de línea en el lateral izquierdo de una ventana, escriba cualquiera de las siguientes:
+
+:set number
+o
+:set nu
+
+Para deshabilitar el número de línea nuevamente se debe entrar con el mismo comando:
+:set nu!
+
+Si usted necesita el número cada vez que inicia su vi / vim, añada la línea siguiente línea a su archivo ~/.vimrc:
+set number
+Guardar y cerrar el archivo.
+
+Saltar a la línea particular de un intérprete de comandos, escriba:
+$ vi +linenumber file.c
+$ vi +300 initlib.c
+
 
 
 
