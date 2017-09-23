@@ -75,6 +75,12 @@ Options Indexes FollowSymLinks,se elimina para que nadie que no sepa una direcci
 
 Y lo cambiamos por:
 
+      <IfModule mod_rewrite.c>
+                Options -Multiviews
+                RewriteEngine On
+                RewriteRule ^([a-zA-Z_-]*)$ index.php?action=$1
+                RewriteRule ^([a-zA-Z_-]*)/([0-9]+) index.php?action=$1&id=$2 [L,QSA]
+#       </IfModule>
 
 
 # vim 
