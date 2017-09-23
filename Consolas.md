@@ -55,7 +55,7 @@ Para ver quién lanza los servicios y saber a quien darle permisos: root@LinuxPC
 Dar permiso a apache sobre el proyecto: root@LinuxPC:/var/www# setfacl -R -m u:www-data:rX cascaras_php
 En otras carpetas tal vez haya que dar permiso de escritura como en var/logs y var/cache
 
-#vim
+# vim 
 
 vi / vim mostrar número de línea de comandos
 
