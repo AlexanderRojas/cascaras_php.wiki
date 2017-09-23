@@ -38,6 +38,9 @@ Comprobar la tabla:mysql> describe cascaras;
 Añadir Registros: INSERT INTO cascaras VALUES ('PHP es un acrónimo recursivo que significa: ', 'Processador Hypermedia Professional', 'Processador HTTP', 'Processador Hypertext HTTP', 'Hypertext Preprocessor');
 Comprobar los datos: mysql> SELECT * FROM cascaras;
 
+# Git
+Clonar: root@LinuxPC:/var/www# git clone https://github.com/Fullceng/cascaras_php.git 
+
 
 
 
