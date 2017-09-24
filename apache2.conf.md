@@ -44,14 +44,14 @@ ServerRoot: La parte superior del árbol de directorios en el que se guardan los
 
 No agregue una barra diagonal al final de la ruta del directorio.
 
-ServerRoot "/ etc / apache2"
+ServerRoot "/etc/apache2"
 
 El archivo de bloqueo de serialización de aceptación DEBE SER ALMACENADO EN UN DISCO LOCAL.
 
 Archivo Mutex: $ {APACHE_LOCK_DIR} por defecto
 
 PidFile: El archivo en el que el servidor debe registrar su número de identificación de proceso cuando se inicia.
-Esto debe establecerse en / etc / apache2 / envvars
+Esto debe establecerse en /etc/apache2/envvars
 
 PidFile $ {APACHE_PID_FILE}
 
@@ -60,9 +60,11 @@ Timeout: El número de segundos antes de recibir y envía tiempo de espera.
 Tiempo de espera 300
 
 KeepAlive: Permite o no permitir conexiones persistentes (más de una solicitud por conexión). Ajuste a "Off" para desactivar.
+
 KeepAlive On
 
 MaxKeepAliveRequests: El número máximo de solicitudes que se deben permitir durante una conexión persistente. Establecer en 0 para permitir una cantidad ilimitada.
+
 Le recomendamos que deje este número alto, para obtener el máximo rendimiento.
 
 MaxKeepAliveRequests 100
@@ -71,12 +73,13 @@ KeepAliveTimeout: Número de segundos que se esperan para la siguiente solicitud
 
 KeepAliveTimeout 5
 
+Éstas deben definirse en /etc/apache2/envvars
 
-Éstas deben definirse en / etc / apache2 / envvars
 Usuario $ {APACHE_RUN_USER}
 Grupo $ {APACHE_RUN_GROUP}
 
 HostnameLookups: Anote los nombres de los clientes o simplemente sus direcciones IP, por ejemplo, www.apache.org (on) o 204.62.129.132 (desactivado).
+
 El valor predeterminado está desactivado porque sería mejor para la red si la gente tuviera que activar a sabiendas esta característica, ya que habilitarla significa que cada solicitud de cliente resultará en al menos una solicitud de búsqueda al servidor de nombres.
 
 HostnameLookups Off
@@ -92,21 +95,16 @@ Valores disponibles: trace8, ..., trace1, debug, info, aviso, warn, error, crit,
 Advertencia de LogLevel
 
 Incluir lista de puertos para escuchar en
+
 Incluye ports.conf
 
+Establece el modelo de seguridad predeterminado del servidor Apache2 HTTPD. No permite el acceso al sistema de archivos raíz fuera de /usr/share y /var/www.
 
-Establece el modelo de seguridad predeterminado del servidor Apache2 HTTPD. No permite el acceso al sistema de archivos raíz fuera de / usr / share y / var / www.
-El primero es utilizado por las aplicaciones web empaquetadas en Debian, este último puede ser utilizado para los directorios locales servidos por el servidor web. Si
-su sistema está sirviendo el contenido de un sub-directorio en / srv usted debe permitir el acceso aquí, o en cualquier anfitrión virtual relacionado.
-<Directorio>
-       Opciones Índices FollowSymLinks
-       AllowOverride Ninguno
-       Requiere todo negado
-</ Directory>
+El primero es utilizado por las aplicaciones web empaquetadas en Debian, este último puede ser utilizado para los directorios locales servidos por el servidor web. Si su sistema está sirviendo el contenido de un sub-directorio en /srv usted debe permitir el acceso aquí, o en cualquier anfitrión virtual relacionado.
 
-<Directorio / usr / share>
-        AllowOverride Ninguno
-        Requiere todo concedido
+<Directorio /usr/share>
+        AllowOverride None
+        Require all granted
 </ Directory>
 
 <Directory /var/www/cascaras_php.com/public_html>
@@ -122,21 +120,17 @@ su sistema está sirviendo el contenido de un sub-directorio en / srv usted debe
 
 </Directory>
 
-<Directorio / srv />
-       Opciones Índices FollowSymLinks
-       AllowOverride Ninguno
-       Requiere todo concedido
+<Directorio /srv/>
+       Options Index FollowSymLinks
+       AllowOverride None
+       Require all granted
 </ Directory>
 
-
-
-
-AccessFileName: nombre del archivo que se busca en cada directorio para directivas de configuración adicionales. Véase también la directiva AllowOverride.
+AccessFileName: Nombre del archivo que se busca en cada directorio para directivas de configuración adicionales. Véase también la directiva AllowOverride.
 
 AccessFileName .htaccess
 
-Las siguientes líneas impiden que los archivos .htaccess y .htpasswd se
-consultados por los clientes Web.
+Las siguientes líneas impiden que los archivos .htaccess y .htpasswd sean consultados por los clientes Web.
 
 <FilesMatch "^ \. Ht">
 Requiere todo negado
@@ -155,8 +149,7 @@ LogFormat "% h% l% u% t \"% r \ "%> s% O" común
 LogFormat "% {Referer} i ->% U" referer
 LogFormat "% {Agente de usuario} i" agente
 
-La inclusión de directorios ignora los archivos de copia de seguridad de los editores y dpkg,
-vea README.Debian para más detalles.
+La inclusión de directorios ignora los archivos de copia de seguridad de los editores y dpkg, vea README.Debian para más detalles.
 
 Incluir fragmentos genéricos de extractos
 IncludeOptional conf-enabled / * .conf
