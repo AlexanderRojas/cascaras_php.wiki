@@ -3,6 +3,7 @@ sudo apt-get update
 sudo apt-get install apache2
 
 root@LinuxPC:/etc/apache2# sudo /etc/init.d/apache2 restart
+
 [ ok ] Restarting apache2 (via systemctl): apache2.service.
 
 root@LinuxPC:/etc# cd /var/log/apache2/erro.log
@@ -47,6 +48,20 @@ Comprobar la tabla:mysql> describe cascaras;
 
 Añadir Registros: INSERT INTO cascaras VALUES ('PHP es un acrónimo recursivo que significa: ', 'Processador Hypermedia Professional', 'Processador HTTP', 'Processador Hypertext HTTP', 'Hypertext Preprocessor');
 Comprobar los datos: mysql> SELECT * FROM cascaras;
+
+# PHP 7.1
+
+; html_errors
+;   Default Value: On
+;   Development Value: On
+;   Production value: On
+
+; log_errors
+;   Default Value: Off
+;   Development Value: On
+;   Production Value: On
+
+
 
 # Git
 Clonar: root@LinuxPC:/var/www# git clone https://github.com/Fullceng/cascaras_php.git
