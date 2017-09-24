@@ -96,3 +96,17 @@ su sistema está sirviendo el contenido de un sub-directorio en / srv usted debe
         AllowOverride Ninguno
         Requiere todo concedido
 </ Directory>
+
+<Directory /var/www/cascaras_php.com/public_html>
+        Options Indexes FollowSymLinks
+        AllowOverride None
+        Require all granted
+  <IfModule mod_rewrite.c>
+        Options -Multiviews
+        RewriteEngine On
+        RewriteRule ^([a-zA-Z_-]*)$ public_html/index.php?action=$1
+        RewriteRule ^([a-zA-Z_-]*)/([0-9]+) public_html/index.php?action=$1&id=$2 [L,QSA]
+  </IfModule>
+
+</Directory>
+
