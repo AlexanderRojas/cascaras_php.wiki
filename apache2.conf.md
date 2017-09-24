@@ -63,3 +63,36 @@ KeepAliveTimeout 5
 Éstas deben definirse en / etc / apache2 / envvars
 Usuario $ {APACHE_RUN_USER}
 Grupo $ {APACHE_RUN_GROUP}
+
+HostnameLookups: Anote los nombres de los clientes o simplemente sus direcciones IP, por ejemplo, www.apache.org (on) o 204.62.129.132 (desactivado).
+El valor predeterminado está desactivado porque sería mejor para la red si la gente tuviera que activar a sabiendas esta característica, ya que habilitarla significa que cada solicitud de cliente resultará en al menos una solicitud de búsqueda al servidor de nombres.
+
+HostnameLookups Off
+
+ErrorLog: La ubicación del archivo de registro de errores.
+Si no especifica una directiva ErrorLog dentro de un contenedor <VirtualHost>, los mensajes de error relacionados con ese host virtual se registrarán aquí. Si * do * define un archivo de registro de error para un contenedor <VirtualHost>, los errores del host se registrarán allí y no aquí.
+
+ErrorLog $ {APACHE_LOG_DIR} /error.log
+
+LogLevel: controla la gravedad de los mensajes registrados en error_log.
+Valores disponibles: trace8, ..., trace1, debug, info, aviso, warn, error, crit, alert, emerg. También es posible configurar el nivel de registro para módulos particulares, p. "Información de LogLevel ssl: warn"
+
+Advertencia de LogLevel
+
+Incluir lista de puertos para escuchar en
+Incluye ports.conf
+
+
+Establece el modelo de seguridad predeterminado del servidor Apache2 HTTPD. No permite el acceso al sistema de archivos raíz fuera de / usr / share y / var / www.
+El primero es utilizado por las aplicaciones web empaquetadas en Debian, este último puede ser utilizado para los directorios locales servidos por el servidor web. Si
+su sistema está sirviendo el contenido de un sub-directorio en / srv usted debe permitir el acceso aquí, o en cualquier anfitrión virtual relacionado.
+<Directorio>
+       Opciones Índices FollowSymLinks
+       AllowOverride Ninguno
+       Requiere todo negado
+</ Directory>
+
+<Directorio / usr / share>
+        AllowOverride Ninguno
+        Requiere todo concedido
+</ Directory>
