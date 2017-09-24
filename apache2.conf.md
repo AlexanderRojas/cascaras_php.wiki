@@ -35,6 +35,10 @@ Se activan mediante enlaces simbólicos de los archivos de configuración dispon
 
 * El binario se llama apache2. Debido al uso de variables de entorno, en la configuración predeterminada, apache2 debe started/stopped con /etc/init.d/apache2 o apache2ctl. Llamar a /usr/bin/apache2 directamente no funcionará con la configuración predeterminada.
 
+root@LinuxPC:/etc/apache2# sudo /etc/init.d/apache2 restart
+[ ok ] Restarting apache2 (via systemctl): apache2.service.
+
+
 
 Configuración global:
 
