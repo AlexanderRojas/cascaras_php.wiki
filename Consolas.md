@@ -5,6 +5,9 @@ sudo apt-get install apache2
 root@LinuxPC:/etc/apache2# sudo /etc/init.d/apache2 restart
 [ ok ] Restarting apache2 (via systemctl): apache2.service.
 
+root@LinuxPC:/etc# cd /var/log/apache2/erro.log
+
+
 # MySQL
 
 Definir Collation utf8: 
