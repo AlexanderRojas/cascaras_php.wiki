@@ -127,4 +127,30 @@ Las siguientes líneas impiden que los archivos .htaccess y .htpasswd se
 consultados por los clientes Web.
 
 <FilesMatch "^ \. Ht">
+Requiere todo negado
+</ FilesMatch>
+
+Las directivas siguientes definen algunos apodos de formato para su uso con una directiva CustomLog.
+
+Éstas se desvían de las definiciones de formato de registro común en que utilizan% O (los bytes reales enviados incluidos los encabezados) en lugar de% b (el tamaño del archivo solicitado), ya que este último hace imposible detectar peticiones parciales.
+
+Tenga en cuenta que no se recomienda el uso de% {X-Forwarded-For} i en lugar de% h.
+En su lugar, utilice mod_remoteip.
+
+LogFormat "% {% v:% p% h% l% u% t \"% r \ "%
+LogFormat "% {% {% {% {% {% {% {% {\ '
+LogFormat "% h% l% u% t \"% r \ "%> s% O" común
+LogFormat "% {Referer} i ->% U" referer
+LogFormat "% {Agente de usuario} i" agente
+
+La inclusión de directorios ignora los archivos de copia de seguridad de los editores y dpkg,
+vea README.Debian para más detalles.
+
+Incluir fragmentos genéricos de extractos
+IncludeOptional conf-enabled / * .conf
+
+Incluya las configuraciones de host virtual:
+IncludeOptional sites-enabled / * .conf
+
+vim: sintaxis = apache ts = 4 sw = 4 pts = 4 sr noet
 
