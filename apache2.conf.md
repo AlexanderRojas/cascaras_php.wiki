@@ -110,3 +110,21 @@ su sistema está sirviendo el contenido de un sub-directorio en / srv usted debe
 
 </Directory>
 
+<Directorio / srv />
+       Opciones Índices FollowSymLinks
+       AllowOverride Ninguno
+       Requiere todo concedido
+</ Directory>
+
+
+
+
+AccessFileName: nombre del archivo que se busca en cada directorio para directivas de configuración adicionales. Véase también la directiva AllowOverride.
+
+AccessFileName .htaccess
+
+Las siguientes líneas impiden que los archivos .htaccess y .htpasswd se
+consultados por los clientes Web.
+
+<FilesMatch "^ \. Ht">
+
