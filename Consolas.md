@@ -114,6 +114,10 @@ Saltar a la línea particular de un intérprete de comandos, escriba:
 $ vi +linenumber file.c
 $ vi +300 initlib.c
 
+# Sublime Text 3
+
+http://www.gitmedio.com/gitmedio/11-plugins-imprescindibles-para-sublime-text-3/
+https://openwebinars.net/blog/5-plugins-imprescindibles-sublime-text/
 
 
 
