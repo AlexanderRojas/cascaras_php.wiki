@@ -8,6 +8,8 @@ root@LinuxPC:/etc/apache2# sudo /etc/init.d/apache2 restart
 
 root@LinuxPC:/etc# cd /var/log/apache2/erro.log
 
+si hay errores: systemctl status apache2.service
+
 
 # MySQL
 
