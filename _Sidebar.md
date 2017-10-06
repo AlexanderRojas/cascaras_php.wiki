@@ -1,5 +1,5 @@
-* [[Bienvenida]]
-  * [[Getting started|Home#getting-started]]
+* [[INTRODUCCIÓN]]
+  * [[Bienvenida| Bienvenidos a Medellín PHP]]
   * [[How it works|Home#how-it-works]]
 * [[Home]]
   * [[Alignment|Formatting#alignment]]
