@@ -2,7 +2,8 @@ http://www.jc-mouse.net/proyectos/crea-un-servicio-web-rest-con-php-y-mysql
 
 | Command | Description |
 | --- | --- |
-| ´´´ <?php
+| ```PHP
+<?php
 /*
  *   Archivo parte de la charla:
  *    "Introducción a RESTFull" 
@@ -27,5 +28,6 @@ function eresFeliz($respuesta){
     	echo "Cambia algo en tu vida, 
     		por ejemplo empieza a estudiar Symfony";
     }
-} ´´´ |![hol](https://www.redeszone.net/app/uploads/2013/12/programacion_c.jpg?x=634&y=309)|
+} 
+```    |![hol](https://www.redeszone.net/app/uploads/2013/12/programacion_c.jpg?x=634&y=309)|
 | `git diff` | Show file differences that **haven't been** staged |
