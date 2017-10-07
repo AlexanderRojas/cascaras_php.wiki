@@ -1,5 +1,3 @@
-# Bienvenidos a Medellín PHP
-
 ```PHP
 <?php
 /*
