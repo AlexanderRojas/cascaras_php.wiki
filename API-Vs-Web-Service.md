@@ -2,7 +2,7 @@
 Es un conjunto de funciones y procedimientos (o métodos, en la programación orientada a objetos) para ser utilizadas por otro software. La ofrecen ciertas bibliotecas como una capa de abstracción.
 
 
-## WEB SERVICE
+## WEB SERVICE --> Servicio Web
 Un Servicio Web es un tipo de API, que casi siempre opera a través de HTTP.
 
 Definición de servicio web por https://www.w3.org/TR/ws-gloss/:
