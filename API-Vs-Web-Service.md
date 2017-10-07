@@ -1,15 +1,10 @@
-¿Qué es una API?
-Una API es un conjunto de funciones y procedimientos que cumplen una o muchas funciones con el fin de ser utilizadas por otro software. Las siglas API vienen del inglés Application Programming Interface. En español sería Interfaz de Programación de Aplicaciones.
+# API --> Application Programming Interface.
+Es un conjunto de funciones y procedimientos (o métodos, en la programación orientada a objetos) para ser utilizadas por otro software. La ofrecen cierta bibliotecas como una capa de abstracción.
 
-Una API nos permite implementar las funciones y procedimientos que engloba en nuestro proyecto sin la necesidad de programarlas de nuevo. En términos de programación, es una capa de abstracción.
-
-API
-La interfaz de programación de aplicaciones, abreviada como API del inglés: Application Programming Interface,​ es un conjunto de subrutinas, funciones y procedimientos (o métodos, en la programación orientada a objetos) que ofrece cierta biblioteca para ser utilizado por otro software como una capa de abstracción.
-
-
-Un API (Application Programming Interface) es el medio por el cual terceros pueden escribir código que interactúa con otro código. Un Servicio Web es un tipo de API, que casi siempre opera a través de HTTP
 
 WEB SERVICE
+Un Servicio Web es un tipo de API, que casi siempre opera a través de HTTP
+
 
 Definición de https://www.w3.org/TR/ws-gloss/:
 "
