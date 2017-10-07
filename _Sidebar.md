@@ -1,6 +1,6 @@
 * [[INTRODUCCIÓN | Bienvenidos a Medellín PHP]]
   * [[Bienvenida| Bienvenidos a Medellín PHP]]
-  * [Introducción]
+  * [[Introducción]]
 * [[Servidores Web]]
   * [[Servidor Web de PHP]]
   * [[Apache]]
