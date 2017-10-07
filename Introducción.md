@@ -1,6 +1,6 @@
 Se estima que el mundo almacenó unos 5 zettabytes en 2014. (Y estamos en 2017).
 
-![Cromograma](http://localhost/cascaras_php.wiki/img/cromograma.gif)
+![Cromograma](https://github.com/gitpitch/gitpitch/blob/master/images/gp-banner.jpg)
 
 ¿Para dónde quiero ir?
 Big Data: Conjuntos de datos o combinaciones de conjuntos de datos cuyo tamaño (volumen), complejidad (variabilidad) y velocidad de crecimiento (velocidad) dificultan su captura, gestión, procesamiento o análisis mediante tecnologías y herramientas convencionales, tales como bases de datos relacionales y estadísticas convencionales o paquetes de visualización, dentro del tiempo necesario para que sean útiles.
