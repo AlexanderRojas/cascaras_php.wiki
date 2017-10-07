@@ -1,10 +1,9 @@
-# API --> Application Programming Interface.
+## API --> Application Programming Interface.
 Es un conjunto de funciones y procedimientos (o métodos, en la programación orientada a objetos) para ser utilizadas por otro software. La ofrecen cierta bibliotecas como una capa de abstracción.
 
 
-WEB SERVICE
+## WEB SERVICE
 Un Servicio Web es un tipo de API, que casi siempre opera a través de HTTP
-
 
 Definición de https://www.w3.org/TR/ws-gloss/:
 "
