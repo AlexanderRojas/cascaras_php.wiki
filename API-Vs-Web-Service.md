@@ -1,5 +1,7 @@
 imgaen APY conteniendo a ws
 
+http://quediferenciahay.com/que-diferencia-hay-entre-api-y-servicio-web/
+https://www.youtube.com/watch?v=SXZ0kDZbOas
 ## API --> Application Programming Interface.
 Es un conjunto de funciones y procedimientos (o métodos, en la programación orientada a objetos) para ser utilizadas por otro software. La ofrecen ciertas bibliotecas como una capa de abstracción.
 
@@ -21,3 +23,11 @@ SOAP (originalmente las siglas de Simple Object Access Protocol) es un protocolo
 
 ## Servicios SOAP (Web Services) ? 
 Son servicios que basan su comunicación bajo el protocolo SOAP (Simple Object Access Protocol) el cual este definido por Wikipedia como “protocolo estándar que define cómo dos objetos en diferentes procesos pueden comunicarse por medio de intercambio de datos XML”. Los servicios SOAP funcionan por lo general por el protocolo HTTP que es lo más común cuando invocamos un Web Services, sin embargo, SOAP no está limitado a este protocolo, si no que puede ser enviado por FTP, POP3, TCP, Colas de mensajería (JMS, MQ, etc).
+
+Resumen
+Todos los servicios Web son API, pero todas las API no son servicios Web.
+Es posible que los servicios Web no realicen todas las operaciones que realizaría una API.
+Un servicio Web utiliza sólo tres estilos de uso: SOAP, REST y XML-RPC.
+Mientras que la API puede utilizar cualquier estilo para la comunicación.
+Un servicio web siempre necesita una red para su funcionamiento mientras que una API no necesita una red para su funcionamiento.
+Una API facilita la interfaz directamente con una aplicación.
