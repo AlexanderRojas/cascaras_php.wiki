@@ -2,6 +2,9 @@ acá debería ir img
 
 https://www.oscarblancarteblog.com/2017/03/06/soap-vs-rest-2/
 
+
+https://es.wikipedia.org/wiki/Llamada_a_procedimiento_remoto
+
 ## SOAP vs REST
 SOAP y REST no se pueden comparar directamente, ya que el primero es un protocolo (o al menos trata de ser) y el segundo es un estilo arquitectónico. 
 
