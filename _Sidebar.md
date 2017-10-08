@@ -15,6 +15,7 @@
 * [[RESTful]]
   * [[Diferencia con REST]]
   * [[Ejemplos]]
+  * [[Cuándo y Por Qué usar RESTFul]] 
 * [[Protocolo HTTP]]
   * [[Encabezados|Markdown#slide-separators]]
   * [[Métodos|Markdown#slide-notes]]
