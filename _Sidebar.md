@@ -38,3 +38,7 @@
   * [[Symfony Silex|Contributing#building]]
   * [[Symfony Componentes|Contributing#building]]
   * [[FOSRestBundle |Contributing#building]]
+* [[ Conclusiones]]
+* [[ Reconocimientos]]
+  * [[ Roy T. Fielding | http://roy.gbiv.com/vita.html]]
+* [[ Bibliografía]]
