@@ -3,6 +3,8 @@ Es un estilo de arquitectura software para sistemas hipermedia distribuidos como
 
 ![Cromograma](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/rest.jpg)
 
+https://en.wikipedia.org/wiki/Representational_state_transfer
+
 
 
 
