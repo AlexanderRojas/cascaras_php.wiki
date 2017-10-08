@@ -26,7 +26,7 @@
   * [[Extensiones|Markdown#content-classes]]
   * [[HTTPS|Markdown#syntax-highlighting]]
 * [[Servidores]]
-  * [[PHP|Configuration#api]]
+  * [[PHP|]]
   * [[Apache]]
 * [[Clientes]]
   * [[Consola - cURL]]
