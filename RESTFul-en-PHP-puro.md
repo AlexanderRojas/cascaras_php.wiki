@@ -29,6 +29,9 @@ INSERT INTO `cascaras` (`id`, `preg`, `resp1`, `resp2`, `resp3`, `resp4`) VALUES
 
 DELETE FROM `cascaras` WHERE `cascaras`.`id` = 3;
 
+
+***
+
 ### ENDPOINTS
 
 OPTIONS: Para ver información general.
@@ -56,6 +59,8 @@ PUT : Para Modificar
 DELETE : Para Eliminar
 
 /cascaras/{id} Para borrar una pregunta totalmente
+
+
 
 
 
