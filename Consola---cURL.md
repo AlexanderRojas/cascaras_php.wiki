@@ -108,5 +108,13 @@ with a data file
     curl -d "@data.json" -X POST http://localhost:3000/data
 
 
+JAlexander@FULL:~$ curl http://18.220.211.198/gastos -X POST -d '{"detalle":"prueba desde curl", "valor:12345", "fecha:2017-10-12"}'
+{
+    "status": "error",
+JAlexander@FULL:~$ curl http://18.220.211.198/gastos -X POST -d '{"detalle": "prueba desde curl", "valor": "12345", "fecha": "2017-10-12"}'
+{
+    "status": "success",
+    "message": "new record added"
+
 
 https://gist.github.com/subfuzion/08c5d85437d5d4f00e58
