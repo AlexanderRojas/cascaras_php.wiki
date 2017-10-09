@@ -33,25 +33,14 @@ DELETE FROM `cascaras` WHERE `cascaras`.`id` = 3;
 
 ### ENDPOINTS
 
-OPTIONS: Para ver información general.   
-/cascaras  Lista todos los Endpoins con los métodos permitidos.
-
-HEAD : Para ver sólo cabeceras. Es decir no contenido.   
-/cascaras
-
-GET : Para consulta         
-/                             host documentación.      
-/cascaras/{formato}           Lista de todas las preguntas y respuestas.   
-/cascaras/{id}/{formato}      Una única pregunta cuyo cascaras.id = id con sus respuestas.   
-
-POST : Para Crear nuevo registro   
-/cascaras Crea una nueva pregunta y sus respuestas.   
-
-PUT : Para Modificar   
-/cascaras/{id}   Para modificar una pregunta o respuesta. 
-
-DELETE : Para Eliminar   
-/cascaras/{id} Para borrar una pregunta totalmente
+[OPTIONS] /cascaras ----------->  Lista los Endpoins con los métodos permitidos y formatos ofrecidos.      
+[HEAD] /cascaras -------------->  recorre todos los enlaces para chequear que no estén rotos.   
+[GET] / ----------------------->  host documentación.      
+[GET] /cascaras/{formato} ----->  Lista de todas las preguntas y respuestas.   
+[GET] /cascaras/{id}/{formato}->  Una única pregunta cuyo cascaras.id = id con sus respuestas.   
+[POST] /cascaras -------------->  Crea una nueva pregunta y sus respuestas.    
+[PUT] /cascaras/{id} ---------->  Modificar una pregunta o respuesta.   
+[DELETE] /cascaras/{id} ------->  Borrar una pregunta totalmente.     
 
 ***
 
