@@ -16,3 +16,6 @@ resp4|texto|
 CREATE TABLE cascaras (preg VARCHAR(100), resp1 VARCHAR(100), resp2 VARCHAR(100), resp3 VARCHAR(100), resp4 VARCHAR(100));
 
 CREATE TABLE `cascaras`.`cascaras` ( `id` INT NOT NULL , `preg` VARCHAR(100) NOT NULL , `resp1` VARCHAR(100) NOT NULL , `resp2` VARCHAR(100) NOT NULL , `resp3` VARCHAR(100) NOT NULL , `resp4` VARCHAR(100) NOT NULL ) ENGINE = MyISAM CHARSET=utf8mb4 COLLATE utf8mb4_general_ci;
+
+INSERT INTO `cascaras` (`id`, `preg`, `resp1`, `resp2`, `resp3`, `resp4`) VALUES (NULL, 'Cuál es la última versión Estable de PHP (12 de octubre 2017).', 'PHP 6', 'PHP 5.6.31', 'PHP 7.1.9', 'PHP 7.1.10'), (NULL, 'El creador de PHP es:', 'Mark R. Zuckerberg', 'Thomas R. Torvalds ', 'Lerdorf T. Rasmus', 'Rasmus Lerdorf');
+
