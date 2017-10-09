@@ -14,3 +14,5 @@ resp4|texto|
 
 ### MySQL 
 CREATE TABLE cascaras (preg VARCHAR(100), resp1 VARCHAR(100), resp2 VARCHAR(100), resp3 VARCHAR(100), resp4 VARCHAR(100));
+
+CREATE TABLE `cascaras`.`cascaras` ( `id` INT NOT NULL , `preg` VARCHAR(100) NOT NULL , `resp1` VARCHAR(100) NOT NULL , `resp2` VARCHAR(100) NOT NULL , `resp3` VARCHAR(100) NOT NULL , `resp4` VARCHAR(100) NOT NULL ) ENGINE = MyISAM CHARSET=utf8mb4 COLLATE utf8mb4_general_ci;
