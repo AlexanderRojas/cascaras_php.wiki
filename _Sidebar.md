@@ -34,7 +34,7 @@
   * [[AJAX]]
 * [[RESTful conocidos]]
 * [[Ejemplos]]
-  * [[PHP Puro|Contributing#building]]
+  * [[PHP Puro|RESTFul en PHP puro]]
   * [[Slim|Contributing#building]]
   * [[Symfony Silex|Contributing#building]]
   * [[Symfony Componentes|Contributing#building]]
