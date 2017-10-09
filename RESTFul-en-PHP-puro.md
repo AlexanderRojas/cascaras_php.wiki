@@ -28,6 +28,41 @@ INSERT INTO `cascaras` (`id`, `preg`, `resp1`, `resp2`, `resp3`, `resp4`) VALUES
 INSERT INTO `cascaras` (`id`, `preg`, `resp1`, `resp2`, `resp3`, `resp4`) VALUES (NULL, 'Cuál es la última versión Estable de PHP (12 de octubre 2017).', 'PHP 6', 'PHP 5.6.31', 'PHP 7.1.9', 'PHP 7.1.10'), (NULL, 'El creador de PHP es:', 'Mark R. Zuckerberg', 'Thomas R. Torvalds ', 'Lerdorf T. Rasmus', 'Rasmus Lerdorf');
 
 DELETE FROM `cascaras` WHERE `cascaras`.`id` = 3;
+
+### ENDPOINTS
+
+OPTIONS: Para ver información general.
+
+/cascaras  Lista todos los Endpoins con los métodos permitidos.
+
+HEAD : Para ver sólo cabeceras. Es decir no contenido.
+
+/cascaras
+
+GET : Para consulta
+
+/                             host documentación
+/cascaras/{formato}           Lista de todas las preguntas y respuestas.
+/cascaras/{id}/{formato}      Una única pregunta cuyo cascaras.id = id con sus respuestas
+
+POST : Para Crear nuevo registro
+
+/cascaras Crea una nueva pregunta y sus respuestas.
+
+PUT : Para Modificar
+
+/cascaras/{id}   Para modificar una pregunta o respuesta. 
+
+DELETE : Para Eliminar
+
+/cascaras/{id} Para borrar una pregunta totalmente
+
+
+
+         
+
+
+
  
 
 
