@@ -39,10 +39,10 @@ OPTIONS: Para ver información general.
 HEAD : Para ver sólo cabeceras. Es decir no contenido.   
 /cascaras
 
-GET : Para consulta      
-/                             host documentación
-/cascaras/{formato}           Lista de todas las preguntas y respuestas.
-/cascaras/{id}/{formato}      Una única pregunta cuyo cascaras.id = id con sus respuestas
+GET : Para consulta         
+/                             host documentación.      
+/cascaras/{formato}           Lista de todas las preguntas y respuestas.   
+/cascaras/{id}/{formato}      Una única pregunta cuyo cascaras.id = id con sus respuestas.   
 
 POST : Para Crear nuevo registro   
 /cascaras Crea una nueva pregunta y sus respuestas.   
