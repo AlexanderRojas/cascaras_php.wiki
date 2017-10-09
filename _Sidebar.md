@@ -8,7 +8,7 @@
   * [[ventajas]]
   * [[Desventajas]]
   * [[Ejemplos]]
-  * [[Partes]]
+  * [[Partes | partes]]
   * [[Slide Properties|Markdown#slide-properties]]
     * [[name|Markdown#name]]
     * [[class|Markdown#class]]
