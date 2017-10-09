@@ -33,7 +33,7 @@ DELETE FROM `cascaras` WHERE `cascaras`.`id` = 3;
 
 ### ENDPOINTS
 
-[OPTIONS] /cascaras ----------->  Lista los Endpoins con los métodos permitidos y formatos ofrecidos.      
+[OPTIONS] /cascaras ----------->  Lista los Endpoins con métodos permitidos y formatos ofrecidos.      
 [HEAD] /cascaras -------------->  recorre todos los enlaces para chequear que no estén rotos.   
 [GET] / ----------------------->  host documentación.      
 [GET] /cascaras/{formato} ----->  Lista de todas las preguntas y respuestas.   
