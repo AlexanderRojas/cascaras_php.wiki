@@ -1,3 +1,5 @@
+## Bibliografía:
+
 https://bbvaopen4u.com/es/actualidad/api-rest-que-es-y-cuales-son-sus-ventajas-en-el-desarrollo-de-proyectos
 https://desarrolloweb.com/articulos/ventajas-inconvenientes-apirest-desarrollo.html
 
@@ -5,8 +7,8 @@ http://php.net/manual/en/migration70.new-features.php
 
 https://www.w3.org/TR/ws-gloss/
 
+http://www.markbaker.ca/blog/2005/04/14/#2005-04-amazon-next
 
-## Bibliografía:
 
 www.wikipedia.org
 
@@ -25,5 +27,7 @@ https://es.wikipedia.org/wiki/Llamada_a_procedimiento_remoto
 https://stackoverflow.com/questions/808421/api-vs-webservice
 
 https://www.linkedin.com/pulse/soap-vs-rest-web-services-beginners-abdelrahman-el-sheikh
+
+http://www.25hoursaday.com/weblog/PermaLink.aspx?guid=7a2f3df2-83f7-471b-bbe6-2d8462060263
 
 
