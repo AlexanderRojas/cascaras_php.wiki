@@ -1,0 +1,1 @@
+![Diferencia entre RESTful y RESTful](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/diferenciaful.JPG)
