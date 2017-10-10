@@ -6,6 +6,9 @@ Big Data: Conjuntos de datos o combinaciones de conjuntos de datos cuyo tamaño 
 
 ![Big Data](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/IoT2.jpg)
 
-Internet de las Cosas: Es el conce pto de conectar cualquier dispositivo con un interruptor de encendido y apagado a Internet (y/o entre sí). Esto incluye todo, desde teléfonos celulares, cafeteras, lavadoras, auriculares, lámparas, dispositivos portátiles y casi cualquier cosa que se pueda imaginar. Esto también se aplica a los componentes de las máquinas, por ejemplo un motor a reacción de un avión o el taladro de una plataforma petrolera.
+Internet de las Cosas: Es el conce pto de conectar cualquier dispositivo con un interruptor de encendido y apagado a Internet (y/o entre sí). Esto incluye todo, desde teléfonos celulares, cafeteras, lavadoras, auriculares, lámparas, dispositivos portátiles y casi cualquier cosa que se pueda imaginar. Esto también se aplica a los componentes de las máquinas, por ejemplo un motor a reacción de un avión o el taladro de una plataforma petrolera.  
+
+### ... Son sólo dos ejemplos de por qué estoy aprendiendo los temas que hoy quiero compartir
+
 
 
