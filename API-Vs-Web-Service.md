@@ -1,3 +1,5 @@
+![API vs Web Service](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/API_ws.png)
+
 ## API --> Application Programming Interface.
 Es un conjunto de funciones y procedimientos (o métodos, en la programación orientada a objetos) para ser utilizadas por otro software. La ofrecen ciertas bibliotecas como una capa de abstracción.
 
