@@ -11,7 +11,7 @@
 ![Resource y Collection](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/representaciones.png)
 
 ## 5. Sin Estado: Stateless.    
-![Resource y Collection](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/stateles.png)
+![Resource y Collection](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/stateless.png)
  
 
 
