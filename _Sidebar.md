@@ -1,4 +1,4 @@
-* [[INTRODUCCIÓN | Bienvenidos a Medellín PHP]]
+* [[INTRODUCCIÓN | Home]]
   * [[Bienvenida| Bienvenidos a Medellín PHP]]
   * [[Introducción]]
   * [[API Vs Web Service]]
