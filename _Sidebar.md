@@ -7,7 +7,6 @@
   * [[Principios REST]]
   * [[Comparación con SOAP]]
   * [[ventajas]]
-  * [[Desventajas]]
   * [[Ejemplos]]
   * [[Partes | Partes]]
 * [[RESTful]]
