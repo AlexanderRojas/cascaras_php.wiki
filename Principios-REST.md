@@ -1,8 +1,11 @@
-1. Todo es un Recurso.
-2. Identificador Único.
-3. Métodos HTTP estándar.
-4. Múltiples Representaciones: 
-5. Sin Estado: Stateless. 
+## 1. Todo es un Recurso.
+![Resource y Collection](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/resourses.png)
+
+## 2. Identificador Único.
+![Resource y Collection](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/uri.jpg)
+## 3. Métodos HTTP estándar.
+## 4. Múltiples Representaciones: 
+## 5. Sin Estado: Stateless. 
 
 
 
