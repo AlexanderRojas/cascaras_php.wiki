@@ -1,6 +1,6 @@
 ```PHP
 <?php
-/*
+/* Mientras esperamos Revisa éste código...
  *    "Introducción a RESTFull" 
  * Alexánder Rojas <MEDELLÍN PHP>
  *     12 de octubre de 2017
