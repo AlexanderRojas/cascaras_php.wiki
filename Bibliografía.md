@@ -1,5 +1,5 @@
 https://bbvaopen4u.com/es/actualidad/api-rest-que-es-y-cuales-son-sus-ventajas-en-el-desarrollo-de-proyectos
-
+https://desarrolloweb.com/articulos/ventajas-inconvenientes-apirest-desarrollo.html
 
 http://php.net/manual/en/migration70.new-features.php
 
