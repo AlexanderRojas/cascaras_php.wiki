@@ -3,8 +3,7 @@
 Recodar: SOAP y REST no se pueden comparar directamente, ya que el primero es un protocolo (o al menos trata de ser) y el segundo es un estilo arquitectónico. 
 
 SOAP requiere de un contrato server-cliente. WSDL.Indica a un cliente cómo componer una solicitud de servicio web y describe la interfaz que proporciona el proveedor del servicio.
-´´´XML
-
+´´´xml
 <? xml version = "1.0"?>
 <application xmlns: xsd = "http://www.w3.org/2001/XMLSchema"
   xmlns: yn = "urn: yahoo: yn"
@@ -44,7 +43,6 @@ SOAP requiere de un contrato server-cliente. WSDL.Indica a un cliente cómo comp
   </ method>
 
 </ application>
-
 ´´´
 
 https://github.com/AlexanderRojas/cascaras_php/blob/master/img/soap_ws.png
