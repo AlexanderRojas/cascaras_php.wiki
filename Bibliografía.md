@@ -14,4 +14,13 @@ www.oscarblancarteblog.com/2017/03/06/soap-vs-rest-2/
 www.stackoverflow.com/questions/19884295/soap-vs-rest-differences
 
 
+https://www.oscarblancarteblog.com/2017/03/06/soap-vs-rest-2/
+
+
+https://es.wikipedia.org/wiki/Llamada_a_procedimiento_remoto
+
+https://stackoverflow.com/questions/808421/api-vs-webservice
+
+https://www.linkedin.com/pulse/soap-vs-rest-web-services-beginners-abdelrahman-el-sheikh
+
 
