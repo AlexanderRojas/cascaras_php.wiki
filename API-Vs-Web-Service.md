@@ -17,4 +17,7 @@ Un servicio Web es un sistema de software diseñado para soportar la interoperab
 * Un servicio Web utiliza sólo tres estilos de uso: SOAP, REST y XML-RPC.
 * Mientras que la API puede utilizar cualquier estilo para la comunicación.
 * Un servicio web siempre necesita una red para su funcionamiento mientras que una API no necesita una red para su funcionamiento.
-* Una API facilita la interfaz directamente con una aplicación.
+* Una API facilita la interfaz directamente con una aplicación.    
+[Ver ejemplo  API y Web Service Google Maps](https://developers.google.com/maps/?hl=es-419)
+
+
