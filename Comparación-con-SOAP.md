@@ -52,10 +52,9 @@ REST va simple y llanamente sobre HTTP.
 ![Diagrama REST](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/rest_ws.png)
 
 La principal diferencia entre SOAP y REST es el grado de acoplamiento entre las implementaciones de cliente y servidor.   
-** Cliente SOAP **---> Aplicación de escritorio personalizada, estrechamente acoplada al servidor.    
-** Cliente REST **---> Navegador. Es un cliente genérico que sabe cómo usar un protocolo y métodos estandarizados.   
-REST no es REST sin **hipermedia y HATEOAS**.    
-REST es el estilo arquitectónico de la **propia web.** 
+### Cliente SOAP ---> Aplicación de escritorio personalizada, estrechamente acoplada al servidor.   
+### Cliente REST ---> Navegador. Es un cliente genérico que sabe cómo usar un protocolo y métodos estandarizados.   ### REST no es REST sin **hipermedia y HATEOAS**.    
+### REST es el estilo arquitectónico de la **propia web.** 
 
 Sin embargo podemos desglosar en:
 ![Cuadro comparativo](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/res_soap.jpg)
