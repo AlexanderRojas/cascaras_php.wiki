@@ -1,7 +1,9 @@
 imgaen APY conteniendo a ws
 
-http://quediferenciahay.com/que-diferencia-hay-entre-api-y-servicio-web/
-https://www.youtube.com/watch?v=SXZ0kDZbOas
+http://quediferenciahay.com/que-diferencia-hay-entre-api-y-servicio-web/   
+https://www.youtube.com/watch?v=SXZ0kDZbOas    
+https://code.tutsplus.com/tutorials/http-headers-for-dummies--net-8039    
+
 ## API --> Application Programming Interface.
 Es un conjunto de funciones y procedimientos (o métodos, en la programación orientada a objetos) para ser utilizadas por otro software. La ofrecen ciertas bibliotecas como una capa de abstracción.
 
