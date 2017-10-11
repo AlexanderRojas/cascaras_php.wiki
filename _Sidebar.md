@@ -14,7 +14,7 @@
   * [[HTTP/1.1|Markdown#slide-separators]]
   * [[HTTPS Seguridad|Markdown#syntax-highlighting]]
   * [[HTTP/2|Markdown#slide-properties]]
-  * [[HTTP para IoT | ]]
+  * [[HTTP para IoT | HTTP para IoT]]
   * [[IoT otros protocolos|https://www.cse.wustl.edu/~jain/cse570-15/ftp/iot_prot/]]
 * [[Servidores]]
   * [[PHP| Servidor-Web-de-PHP]]
