@@ -7,7 +7,7 @@
   * [[Principios REST]]
   * [[Comparación con SOAP]]
   * [[ventajas]]
-  * [[Diferencia con REST]]
+  * [[RESTful]]
   * [[Ejemplos]]
 * [[Protocolo HTTP]]
   * [[HTTP/1.1|Markdown#slide-separators]]
