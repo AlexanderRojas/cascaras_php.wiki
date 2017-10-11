@@ -22,7 +22,6 @@
 * [[Clientes]]
   * [[Consola - cURL]]
   * [[AJAX]]
-* [[RESTful conocidos]]
 * [[Ejemplos]]
   * [[PHP Puro|RESTFul en PHP puro]]
   * [[Slim|Contributing#building]]
