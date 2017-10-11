@@ -11,7 +11,7 @@
   * [[Diferencia con REST]]
   * [[Ejemplos]]
   * [[Cuándo y Por Qué usar RESTFul]] 
-  * [[Protocolo HTTP]]
+* [[Protocolo HTTP]]
   * [[HTTP/1.1|Markdown#slide-separators]]
   * [[HTTPS Seguridad|Markdown#syntax-highlighting]]
   * [[HTTP/2|Markdown#slide-properties]]
