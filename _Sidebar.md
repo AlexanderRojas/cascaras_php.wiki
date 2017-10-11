@@ -24,7 +24,7 @@
   * [[AJAX]]
 * [[Ejemplos]]
   * [[PHP Puro|RESTFul en PHP puro]]
-  * [[Slim|https://www.slimframework.com/]]
+  * [[Slim|https://github.com/shahroznawaz/Rest-API-in-Silex/tree/master/src/Todos/Middleware]]
   * [[Symfony Silex| https://silex.symfony.com/download]]
   * [[Symfony Componentes| https://symfony.com/components]]
   * [[FOSRestBundle | http://rest.1kit.net/]]
