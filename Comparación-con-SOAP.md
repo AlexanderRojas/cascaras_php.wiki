@@ -2,7 +2,7 @@
 
 Recodar: SOAP y REST no se pueden comparar directamente, ya que el primero es un protocolo (o al menos trata de ser) y el segundo es un estilo arquitectónico. 
 
-SOAP requiere de un contrato server-cliente  **WSDL** que indica a un cliente cómo componer una solicitud de servicio web y describe la interfaz que proporciona el proveedor del servicio.
+SOAP requiere de un contrato server-cliente  **WSDL** que indica a un cliente cómo componer una solicitud de servicio web y describe la interfaz que proporciona el proveedor del servicio. (licencias Nokia)
 
 ```xml
 <? xml version = "1.0"?>
