@@ -10,7 +10,7 @@
 * [[RESTful]]
   * [[Diferencia con REST]]
   * [[Ejemplos]]
-  * [[Cuándo y Por Qué usar RESTFul]] 
+  * [[Cuándo usar RESTFul]] 
 * [[Protocolo HTTP]]
   * [[HTTP/1.1|Markdown#slide-separators]]
   * [[HTTPS Seguridad|Markdown#syntax-highlighting]]
