@@ -14,7 +14,6 @@
   * [[HTTPS Seguridad|Markdown#syntax-highlighting]]
   * [[HTTP/2|Markdown#slide-properties]]
   * [[HTTP para IoT | HTTP para IoT]]
-  * [[IoT otros protocolos|RESTful]]
 * [[Servidores]]
   * [[PHP| Servidor-Web-de-PHP]]
   * [[Apache]]
