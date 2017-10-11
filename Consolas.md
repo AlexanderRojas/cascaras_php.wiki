@@ -22,6 +22,7 @@ Definir Collation utf8:
 - caracter-set-server = utf8mb4
   
 Entrar a MySQL : alexander@LinuxPC:/var/www$ mysql -u root -p
+la clave es 123
 
 Ver las bases de datos existentes: mysql> show databases;
 
@@ -39,7 +40,7 @@ El comando mencionado anteriormente fuerza la recarga de esta caché, leyéndola
 
 Salir: mysql> quit
 
-Entrar con nuevo usuario: root@LinuxPC:/etc/mysql# mysql -u cascarasuser -p
+Entrar con nuevo usuario: root@LinuxPC:/etc/mysql# mysql -u cascarasuser -p (rest0user y 123456)
 
 Usar la base nueva: mysql> use cascaras;
 
