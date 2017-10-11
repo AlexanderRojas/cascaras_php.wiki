@@ -1,7 +1,1 @@
-ojo: HTTP2
-
-# ojo  HTTP2  ¡¡¡
-
-https://tools.ietf.org/html/rfc2068
-
-extension   https://tools.ietf.org/html/rfc2518
+![Modelo OSI](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/modelo_osi.png)
