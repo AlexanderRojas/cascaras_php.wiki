@@ -22,7 +22,7 @@
 * [[Ejemplos]]
   * [[PHP Puro|RESTFul en PHP puro]]
   * [[Slim|https://github.com/slimphp/Slim]]
-  * [[Symfony Silex| https://github.com/shahroznawaz/Rest-API-in-Silex/tree/master/src/Todos/Middleware]]
+  * [[Symfony Silex| https://github.com/shahroznawaz/Rest-API-in-Silex]]
   * [[Symfony Componentes| https://symfony.com/components]]
   * [[FOSRestBundle | http://rest.1kit.net/]]
 * [[ Conclusiones]]
