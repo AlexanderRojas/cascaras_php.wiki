@@ -1,4 +1,1 @@
-https://trac.tools.ietf.org/id/draft-keranen-t2trg-rest-iot-04.html
-
-dominio crusado xmlhttpRequest()
-https://developer.mozilla.org/es/docs/Web/HTTP/Access_control_CORS
+![Conclusiones](http://2.bp.blogspot.com/-rjfGpacnPhY/VA779XhDj3I/AAAAAAAAD34/ZmituLlBHqc/s1600/beats-me.jpeg)
