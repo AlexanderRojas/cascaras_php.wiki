@@ -1,1 +1,1 @@
-![Conclusiones](http://2.bp.blogspot.com/-rjfGpacnPhY/VA779XhDj3I/AAAAAAAAD34/ZmituLlBHqc/s1600/beats-me.jpeg)
+![Conclusiones](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/conclusiones.jpeg)
