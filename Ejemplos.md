@@ -6,7 +6,7 @@
 
 [Todo lo de developers](https://developer.mozilla.org/es/)
 
-[Mercado Libre] (http://developers.mercadolibre.com/)
+[Mercado Libre](http://developers.mercadolibre.com/)
 
 Aplicaciones:
 
