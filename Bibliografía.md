@@ -13,6 +13,11 @@ http://www.markbaker.ca/blog/2005/04/14/#2005-04-amazon-next
 
 www.wikipedia.org
 
+https://trac.tools.ietf.org/id/draft-keranen-t2trg-rest-iot-04.html
+
+dominio crusado xmlhttpRequest()
+https://developer.mozilla.org/es/docs/Web/HTTP/Access_control_CORS
+
 www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
 
 www.oscarblancarteblog.com/2017/03/06/soap-vs-rest-2/
