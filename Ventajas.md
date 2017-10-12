@@ -14,4 +14,4 @@ Metodos seguros, Idempotentes.
 
 ## 4.	Escalabilidad y Rendimiento.
 ![Estacalabilidad y Rendimiento](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/escalabilidad.JPG)
-Aumentar servidores sin sincronización por que sin estado. Tiempo de espera?¡¡
+Aumentar servidores sin sincronización por que sin estado. Tiempo de espera?¡¡. DoS.
