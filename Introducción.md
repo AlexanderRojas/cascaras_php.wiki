@@ -1,4 +1,4 @@
-Se estima que el mundo almacenó unos 5 zettabytes en 2014. (Y estamos en 2017).
+Lo que hace unos siglos fue el oro o hace una década el petróleo, hoy son los datos. Según IBM, cada día se generan 2,5 quintillones de bytes en datos ... [MeData](http://www.rutanmedellin.org/es/competencia-de-datos-medata-2017)
 
 ![Big Data](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/bigdata.jpg)
 
