@@ -39,6 +39,3 @@ Ejemplo con PostMan para un POST en el endpoint de preguntas para creacion
 Inline image 1
 
 GET el generador creo un controlador que devuelve en el "endpoint" distintos formatos 
-
-http://127.0.0.1:8000/api/preguntas.json
-http://127.0.0.1:8000/api/preguntas.xml
