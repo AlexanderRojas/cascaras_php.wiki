@@ -1,4 +1,4 @@
-## REST es una tecnología mucho más flexible
+## REST es una tecnología mucho más flexible. Estandar.
 
 ## 1.	Separación del Recurso y la representación.
 ![Separación Recurso](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/separacion_de_recurso.JPG)   
