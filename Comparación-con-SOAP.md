@@ -58,6 +58,7 @@ La principal diferencia entre SOAP y REST es el grado de acoplamiento entre las 
 ### REST es el estilo arquitectónico de la **propia web.** 
 
 Sin embargo podemos desglosar en:
+
 ![Cuadro comparativo](https://github.com/AlexanderRojas/cascaras_php/blob/master/img/res_soap.jpg)
 
 
