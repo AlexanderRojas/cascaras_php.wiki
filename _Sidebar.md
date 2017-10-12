@@ -19,7 +19,7 @@
 * [[Clientes]]
   * [[Consola - cURL]]
   * [[AJAX]]
-* [[Ejemplos]]
+* [[Ejemplos de Códigos]]
   * [[PHP Puro|RESTFul en PHP puro]]
   * [[Slim|https://github.com/slimphp/Slim]]
   * [[Symfony Silex| https://github.com/shahroznawaz/Rest-API-in-Silex]]
